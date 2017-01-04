@@ -1,6 +1,7 @@
 You should add maven to your copy of the code, set your pom.xml file up as follows:
 
-`<?xml version="1.0" encoding="UTF-8"?>
+`
+<?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
@@ -28,4 +29,5 @@ You should add maven to your copy of the code, set your pom.xml file up as follo
             <!-- <classifier>shaded</classifier> <!- Include this line if you want a shaded jar (all the Discord4J dependencies bundled into one jar)-->
         </dependency>
     </dependencies>
-</project>`
+</project>
+`
